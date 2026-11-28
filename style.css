@@ -1346,7 +1346,7 @@ h3 {
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: 3.2rem minmax(0, 1fr) minmax(0, 0.8fr) 5.5rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) 5.5rem;
   align-items: center;
   gap: clamp(0.5rem, 2vw, 2rem);
   min-height: 6rem;
@@ -1387,11 +1387,6 @@ h3 {
     inset 0 3px 8px rgb(35 20 13 / 34%),
     0 2px 0 #2b1c15,
     0 6px 12px rgb(15 7 3 / 38%);
-}
-
-.explore-drawer-number {
-  color: #e3c583;
-  font: italic 1.5rem var(--font-display);
 }
 
 .explore-drawer-name {
@@ -3101,7 +3096,7 @@ h3 {
   }
 
   .explore-drawer-handle {
-    grid-template-columns: 2rem minmax(0, 1fr) 4.4rem;
+    grid-template-columns: minmax(0, 1fr) 4.4rem;
   }
 
   .explore-drawer-material {
