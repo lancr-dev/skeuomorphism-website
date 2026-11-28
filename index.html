@@ -3,13 +3,109 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Almost Tangible — Skeuomorphism Showcase | Lance Ducante</title>
     <meta
       name="description"
-      content="Step into a tactile showcase of skeuomorphic web design. Explore familiar materials, physical controls, and interfaces you can almost touch."
+      content="Explore Almost Tangible, an interactive skeuomorphic web design showcase featuring tactile materials, wooden drawers, a turnable notebook, and physical hardware controls."
     />
+    <meta name="author" content="Lance Ducante" />
+    <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#493225" />
-    <title>Almost Tangible - Skeuomorphism | Lance Ducante</title>
-    <link rel="icon" type="image/icon" href="images/almost-tangible-logo.png" />
+
+    <link rel="canonical" href="https://skeuomorphism-website.vercel.app/" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="images/almost-tangible-logo.svg"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="images/almost-tangible-logo.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="images/almost-tangible-logo.png"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://skeuomorphism-website.vercel.app/"
+    />
+    <meta property="og:site_name" content="Almost Tangible" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:title"
+      content="Almost Tangible — Interactive Skeuomorphic Web Design"
+    />
+    <meta
+      property="og:description"
+      content="Step onto a tactile digital desk. Turn notebook pages, pull open walnut drawers, and test physical switches, dials, and studio faders."
+    />
+    <meta
+      property="og:image"
+      content="https://skeuomorphism-website.vercel.app/images/og-preview.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Almost Tangible skeuomorphic desk interface with cream paper, leather field notes, and a brass rotary dial on warm walnut wood"
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:url"
+      content="https://skeuomorphism-website.vercel.app/"
+    />
+    <meta
+      name="twitter:title"
+      content="Almost Tangible — Interactive Skeuomorphic Web Design"
+    />
+    <meta
+      name="twitter:description"
+      content="Step onto a tactile digital desk. Turn notebook pages, pull open walnut drawers, and test physical switches, dials, and studio faders."
+    />
+    <meta
+      name="twitter:image"
+      content="https://skeuomorphism-website.vercel.app/images/og-preview.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Almost Tangible skeuomorphic desk interface with cream paper, leather field notes, and a brass rotary dial on warm walnut wood"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Almost Tangible",
+        "alternateName": "Almost Tangible — Skeuomorphism Showcase",
+        "url": "https://skeuomorphism-website.vercel.app/",
+        "description": "An interactive showcase of skeuomorphic web design exploring familiar physical materials, light, depth, and tactile digital controls.",
+        "inLanguage": "en",
+        "image": "https://skeuomorphism-website.vercel.app/images/og-preview.png",
+        "keywords": [
+          "skeuomorphism",
+          "skeuomorphic web design",
+          "tactile UI",
+          "interactive web design",
+          "digital craftsmanship"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Lance Ducante"
+        }
+      }
+    </script>
+
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
@@ -24,29 +120,72 @@
             href="#home"
             aria-label="Almost Tangible, back to top"
           >
-            <span class="site-logo-mark" aria-hidden="true">AT</span>
+            <img
+              class="site-logo-mark"
+              src="images/almost-tangible-logo.svg"
+              alt=""
+              width="42"
+              height="42"
+              aria-hidden="true"
+            />
             <span class="site-logo-name">Almost Tangible</span>
           </a>
-          <span class="site-header-edition"
-            >An interactive skeuomorphism design · Lance Ducante</span
-          >
+          <div class="site-header-meta">
+            <span class="site-header-edition"
+              >An interactive skeuomorphism design · Lance Ducante</span
+            >
+            <button
+              class="audio-toggle"
+              type="button"
+              data-audio-toggle
+              aria-pressed="false"
+              aria-label="Toggle tactile mechanical sound effects"
+            >
+              <span class="audio-toggle-led" aria-hidden="true"></span>
+              <span class="audio-toggle-label">Sound: Off</span>
+            </button>
+          </div>
         </div>
-
-        <nav class="site-nav" aria-label="Main navigation">
-          <ul class="site-nav-tabs">
-            <li><a class="site-nav-tab" href="#home">The desk</a></li>
-            <li><a class="site-nav-tab" href="#about">The idea</a></li>
-            <li><a class="site-nav-tab" href="#explore">The collection</a></li>
-            <li><a class="site-nav-tab" href="#controls">The workshop</a></li>
-          </ul>
-        </nav>
       </header>
+
+      <nav class="site-nav" aria-label="Main navigation" data-sticky-nav>
+        <ul class="site-nav-tabs">
+          <li>
+            <a
+              class="site-nav-tab is-active"
+              href="#home"
+              data-nav-link="home"
+              aria-current="location"
+              >The desk</a
+            >
+          </li>
+          <li>
+            <a class="site-nav-tab" href="#about" data-nav-link="about"
+              >The idea</a
+            >
+          </li>
+          <li>
+            <a class="site-nav-tab" href="#explore" data-nav-link="explore"
+              >The collection</a
+            >
+          </li>
+          <li>
+            <a class="site-nav-tab" href="#controls" data-nav-link="controls"
+              >The workshop</a
+            >
+          </li>
+        </ul>
+        <div class="nav-progress-track" aria-hidden="true">
+          <span class="nav-progress-bar" data-scroll-progress></span>
+        </div>
+      </nav>
 
       <main id="main-content">
         <section
           class="hero desk-surface"
           id="home"
           aria-labelledby="hero-title"
+          data-section="home"
         >
           <div class="hero-content paper-sheet">
             <p class="section-kicker">A study in digital tactility</p>
@@ -61,32 +200,64 @@
               >
               <a class="button button-paper" href="#about">Discover the idea</a>
             </div>
-            <p class="hero-footnote">
+            <p class="hero-footnote" data-hero-hint>
               Look closer. Press something. See what happens.
             </p>
           </div>
 
           <div
             class="hero-still-life"
-            aria-label="A desk arrangement of familiar objects"
+            role="group"
+            aria-label="Interactive desk objects"
           >
-            <div class="hero-notebook notebook-object" aria-hidden="true">
-              <span class="notebook-object-binding"></span>
+            <button
+              class="hero-notebook notebook-object"
+              type="button"
+              data-desk-notebook
+              aria-label="Field Notes leather notebook — open the notebook section"
+            >
+              <span class="notebook-object-binding" aria-hidden="true"></span>
+              <span class="notebook-object-sheen" aria-hidden="true"></span>
               <span class="notebook-object-title">FIELD NOTES</span>
               <span class="notebook-object-subtitle"
                 >Materials / Light / Depth</span
               >
-            </div>
-            <div class="hero-tag tag-object" aria-hidden="true">
-              PLEASE TOUCH
-            </div>
-            <div class="hero-control control-object" aria-hidden="true">
+            </button>
+
+            <button
+              class="hero-tag tag-object"
+              type="button"
+              data-desk-tag
+              aria-label="Hanging paper tag — swing tag to read note"
+            >
+              <span class="tag-object-text" data-desk-tag-text
+                >PLEASE TOUCH</span
+              >
+            </button>
+
+            <button
+              class="hero-control control-object"
+              type="button"
+              data-desk-dial
+              aria-label="Experiment No. 01 brass dial — turn to step through detents"
+            >
               <span class="control-object-label">EXPERIMENT No. 01</span>
-              <span class="control-object-disc"></span>
-              <span class="control-object-caption">TURN THE PAGE</span>
-            </div>
-            <div class="hero-pencil pencil-object" aria-hidden="true"></div>
+              <span class="control-object-disc" aria-hidden="true">
+                <span class="control-object-notch"></span>
+              </span>
+              <span class="control-object-caption" data-desk-dial-caption
+                >TURN THE DIAL</span
+              >
+            </button>
+
+            <button
+              class="hero-pencil pencil-object"
+              type="button"
+              data-desk-pencil
+              aria-label="Wooden drafting pencil — nudge to roll across the desk"
+            ></button>
           </div>
+
           <a class="hero-scroll" href="#about"
             >Open the notebook <span aria-hidden="true">↓</span></a
           >
@@ -96,8 +267,9 @@
           class="about section-pad"
           id="about"
           aria-labelledby="about-title"
+          data-section="about"
         >
-          <div class="section-heading">
+          <div class="section-heading" data-reveal>
             <p class="section-kicker">01 / The idea</p>
             <h2 id="about-title">Designed to feel familiar.</h2>
             <p>
@@ -106,30 +278,108 @@
             </p>
           </div>
 
-          <div class="about-notebook notebook-spread">
-            <article class="notebook-page notebook-page-left">
-              <p class="notebook-page-number">Page 01</p>
-              <h3>The material</h3>
-              <p>
-                Paper invites reading. Metal suggests precision. Wood gives a
-                workspace warmth. Each surface carries a useful association.
-              </p>
-              <p class="notebook-annotation">
-                A surface should have a purpose.
-              </p>
-            </article>
-            <article class="notebook-page notebook-page-right">
-              <p class="notebook-page-number">Page 02</p>
-              <h3>The behavior</h3>
-              <p>
-                Raised buttons invite a press. Recessed tracks guide movement.
-                Familiar visual cues make an action easier to recognize.
-              </p>
-              <a class="notebook-page-link" href="#controls"
-                >Try the controls <span aria-hidden="true">↗</span></a
+          <div
+            class="about-notebook notebook-spread"
+            data-reveal="book"
+            data-notebook
+          >
+            <div class="notebook-spread-inner" data-notebook-stage>
+              <div
+                class="notebook-spread-pair is-active"
+                data-spread="0"
+                aria-hidden="false"
               >
-            </article>
-            <span class="about-paperclip" aria-hidden="true"></span>
+                <article class="notebook-page notebook-page-left">
+                  <p class="notebook-page-number">Page 01</p>
+                  <h3>The material</h3>
+                  <p>
+                    Paper invites reading. Metal suggests precision. Wood gives
+                    a workspace warmth. Each surface carries a useful
+                    association.
+                  </p>
+                  <p class="notebook-annotation">
+                    A surface should have a purpose.
+                  </p>
+                </article>
+                <article class="notebook-page notebook-page-right">
+                  <p class="notebook-page-number">Page 02</p>
+                  <h3>The behavior</h3>
+                  <p>
+                    Raised buttons invite a press. Recessed tracks guide
+                    movement. Familiar visual cues make an action easier to
+                    recognize.
+                  </p>
+                  <a class="notebook-page-link" href="#controls"
+                    >Try the controls <span aria-hidden="true">↗</span></a
+                  >
+                </article>
+              </div>
+
+              <div
+                class="notebook-spread-pair"
+                data-spread="1"
+                aria-hidden="true"
+              >
+                <article class="notebook-page notebook-page-left">
+                  <p class="notebook-page-number">Page 03</p>
+                  <h3>Light &amp; depth</h3>
+                  <p>
+                    A consistent overhead light source gives every bezel, rim,
+                    and lip believable thickness. Shadows anchor objects to the
+                    desk instead of letting them float.
+                  </p>
+                  <p class="notebook-annotation">
+                    Light explains what is raised and what is inset.
+                  </p>
+                </article>
+                <article class="notebook-page notebook-page-right">
+                  <p class="notebook-page-number">Page 04</p>
+                  <h3>Tactile response</h3>
+                  <p>
+                    Real tools answer back. A shutter yields with travel, a
+                    switch snaps over center, and a drawer slides forward along
+                    wooden runners.
+                  </p>
+                  <a class="notebook-page-link" href="#explore"
+                    >Open the drawers <span aria-hidden="true">↗</span></a
+                  >
+                </article>
+              </div>
+            </div>
+
+            <div class="notebook-controls">
+              <button
+                class="notebook-turn-btn"
+                type="button"
+                data-notebook-prev
+                disabled
+                aria-label="Turn to previous notebook spread"
+              >
+                <span aria-hidden="true">←</span> Pages 01–02
+              </button>
+              <span
+                class="notebook-spread-indicator"
+                data-notebook-status
+                role="status"
+                aria-live="polite"
+                >Spread 1 of 2</span
+              >
+              <button
+                class="notebook-turn-btn"
+                type="button"
+                data-notebook-next
+                aria-label="Turn to next notebook spread"
+              >
+                Pages 03–04 <span aria-hidden="true">→</span>
+              </button>
+            </div>
+
+            <button
+              class="about-paperclip"
+              type="button"
+              data-paperclip
+              aria-label="Brushed steel paperclip — nudge clip"
+            ></button>
           </div>
         </section>
 
@@ -137,17 +387,19 @@
           class="explore section-pad"
           id="explore"
           aria-labelledby="explore-title"
+          data-section="explore"
         >
-          <div class="section-heading">
+          <div class="section-heading" data-reveal>
             <p class="section-kicker">02 / The collection</p>
             <h2 id="explore-title">Four worlds. Four ways to feel.</h2>
             <p>Open a drawer and see how a material shapes its interface.</p>
           </div>
 
-          <div class="explore-drawers">
+          <div class="explore-drawers" data-reveal="cabinet">
             <details
               class="explore-drawer explore-drawer-desk"
               name="collection"
+              data-drawer
             >
               <summary class="explore-drawer-handle">
                 <span class="explore-drawer-number">01</span>
@@ -159,19 +411,48 @@
                   >Open ↗</span
                 >
               </summary>
-              <div class="explore-drawer-content">
-                <p>
-                  Notes, labels, and stacked pages turn information into
-                  something you can leaf through.
-                </p>
-                <a href="#about"
-                  >See the notebook <span aria-hidden="true">↗</span></a
-                >
+              <div class="explore-drawer-body">
+                <div class="explore-drawer-content">
+                  <div class="drawer-content-copy">
+                    <p>
+                      Notes, labels, and stacked pages turn information into
+                      something you can leaf through.
+                    </p>
+                    <a href="#about"
+                      >See the notebook <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                  <ul class="material-swatches" aria-label="Desk materials">
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-walnut"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Walnut</span>
+                    </li>
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-paper"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Paper</span>
+                    </li>
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-brass"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Brass</span>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </details>
+
             <details
               class="explore-drawer explore-drawer-console"
               name="collection"
+              data-drawer
             >
               <summary class="explore-drawer-handle">
                 <span class="explore-drawer-number">02</span>
@@ -183,19 +464,51 @@
                   >Open ↗</span
                 >
               </summary>
-              <div class="explore-drawer-content">
-                <p>
-                  Raised switches and inset indicators give each action a clear
-                  physical response.
-                </p>
-                <a href="#controls"
-                  >Try the switches <span aria-hidden="true">↗</span></a
-                >
+              <div class="explore-drawer-body">
+                <div class="explore-drawer-content">
+                  <div class="drawer-content-copy">
+                    <p>
+                      Raised switches and inset indicators give each action a
+                      clear physical response.
+                    </p>
+                    <a href="#workshop-switch"
+                      >Try the switches <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                  <ul
+                    class="material-swatches"
+                    aria-label="Control room materials"
+                  >
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-steel"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Steel</span>
+                    </li>
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-rubber"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Rubber</span>
+                    </li>
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-light"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Light</span>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </details>
+
             <details
               class="explore-drawer explore-drawer-studio"
               name="collection"
+              data-drawer
             >
               <summary class="explore-drawer-handle">
                 <span class="explore-drawer-number">03</span>
@@ -207,19 +520,48 @@
                   >Open ↗</span
                 >
               </summary>
-              <div class="explore-drawer-content">
-                <p>
-                  A mixer is a natural model for adjusting a value you can see
-                  and feel changing.
-                </p>
-                <a href="#workshop-level"
-                  >Move the fader <span aria-hidden="true">↗</span></a
-                >
+              <div class="explore-drawer-body">
+                <div class="explore-drawer-content">
+                  <div class="drawer-content-copy">
+                    <p>
+                      A mixer is a natural model for adjusting a value you can
+                      see and feel changing.
+                    </p>
+                    <a href="#workshop-level"
+                      >Move the fader <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                  <ul class="material-swatches" aria-label="Studio materials">
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-aluminum"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Aluminum</span>
+                    </li>
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-dial"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Dials</span>
+                    </li>
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-vu"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Meter</span>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </details>
+
             <details
               class="explore-drawer explore-drawer-camera"
               name="collection"
+              data-drawer
             >
               <summary class="explore-drawer-handle">
                 <span class="explore-drawer-number">04</span>
@@ -231,14 +573,41 @@
                   >Open ↗</span
                 >
               </summary>
-              <div class="explore-drawer-content">
-                <p>
-                  A shutter button shows how a single deliberate press can feel
-                  satisfying.
-                </p>
-                <a href="#workshop-shutter"
-                  >Press the shutter <span aria-hidden="true">↗</span></a
-                >
+              <div class="explore-drawer-body">
+                <div class="explore-drawer-content">
+                  <div class="drawer-content-copy">
+                    <p>
+                      A shutter button shows how a single deliberate press can
+                      feel satisfying.
+                    </p>
+                    <a href="#workshop-shutter"
+                      >Press the shutter <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                  <ul class="material-swatches" aria-label="Camera materials">
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-leather"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Leather</span>
+                    </li>
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-glass"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Glass</span>
+                    </li>
+                    <li class="material-swatch">
+                      <span
+                        class="swatch-chip swatch-chrome"
+                        aria-hidden="true"
+                      ></span>
+                      <span>Chrome</span>
+                    </li>
+                  </ul>
+                </div>
               </div>
             </details>
           </div>
@@ -248,32 +617,99 @@
           class="comparison section-pad"
           id="details"
           aria-labelledby="comparison-title"
+          data-section="explore"
         >
-          <div class="section-heading">
+          <div class="section-heading" data-reveal>
             <p class="section-kicker">03 / The details</p>
             <h2 id="comparison-title">A familiar shape says more.</h2>
             <p>
               Real-world cues help show what a control does before you use it.
+              Toggle the ledger mode to compare flat shapes against tactile
+              depth.
             </p>
           </div>
 
-          <div class="comparison-board">
-            <div class="comparison-board-head" aria-hidden="true">
-              <span>On a screen</span>
-              <span>Inspired by life</span>
+          <div
+            class="comparison-board"
+            data-reveal="sheet"
+            data-comparison-board
+          >
+            <div class="comparison-board-toolbar">
+              <button
+                class="ledger-mode-toggle"
+                type="button"
+                data-ledger-mode
+                aria-pressed="false"
+              >
+                <span data-ledger-mode-label>Surface: Tactile</span>
+              </button>
+              <div class="comparison-board-head" aria-hidden="true">
+                <span>On a screen</span>
+                <span>Inspired by life</span>
+                <span>Feel the cue</span>
+              </div>
             </div>
+
             <dl class="comparison-list">
-              <div class="comparison-row">
+              <div class="comparison-row" data-reveal-item>
                 <dt>A button</dt>
                 <dd>A raised switch that invites a press</dd>
+                <dd class="comparison-specimen">
+                  <button
+                    class="specimen-button"
+                    type="button"
+                    data-specimen-button
+                    aria-label="Test miniature tactile push button"
+                  >
+                    Press
+                  </button>
+                </dd>
               </div>
-              <div class="comparison-row">
+              <div class="comparison-row" data-reveal-item>
                 <dt>A slider</dt>
                 <dd>A studio fader that shows its level</dd>
+                <dd class="comparison-specimen">
+                  <input
+                    class="specimen-slider"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="64"
+                    data-specimen-slider
+                    aria-label="Test miniature tactile slider"
+                  />
+                </dd>
               </div>
-              <div class="comparison-row">
+              <div class="comparison-row" data-reveal-item>
                 <dt>A collection</dt>
                 <dd>Labeled drawers you can open</dd>
+                <dd class="comparison-specimen">
+                  <button
+                    class="specimen-tab"
+                    type="button"
+                    data-specimen-tab
+                    aria-expanded="false"
+                  >
+                    <span class="specimen-tab-front">Folder 03</span>
+                    <span class="specimen-tab-peek" aria-hidden="true"
+                      >Filed</span
+                    >
+                  </button>
+                </dd>
+              </div>
+              <div class="comparison-row" data-reveal-item>
+                <dt>A dial</dt>
+                <dd>A knurled knob with crisp mechanical stops</dd>
+                <dd class="comparison-specimen">
+                  <button
+                    class="specimen-dial"
+                    type="button"
+                    data-specimen-dial
+                    aria-label="Turn miniature tactile dial"
+                  >
+                    <span class="specimen-dial-notch" aria-hidden="true"></span>
+                  </button>
+                </dd>
               </div>
             </dl>
           </div>
@@ -283,30 +719,57 @@
           class="workshop section-pad"
           id="controls"
           aria-labelledby="workshop-title"
+          data-section="controls"
         >
-          <div class="section-heading">
+          <div class="section-heading" data-reveal>
             <p class="section-kicker">04 / The workshop</p>
-            <h2 id="workshop-title">Press. Slide. Switch.</h2>
+            <h2 id="workshop-title">Press. Slide. Switch. Turn.</h2>
             <p>
               Real controls make the idea click. Try each one with a mouse,
-              keyboard, or touch.
+              keyboard, or touch — the lamp and fader even respond to each
+              other.
             </p>
           </div>
 
           <div
             class="workshop-panel"
             aria-label="Interactive component workshop"
+            data-reveal="chassis"
           >
+            <span class="panel-screw screw-tl" aria-hidden="true"></span>
+            <span class="panel-screw screw-tr" aria-hidden="true"></span>
+            <span class="panel-screw screw-bl" aria-hidden="true"></span>
+            <span class="panel-screw screw-br" aria-hidden="true"></span>
+
             <div class="workshop-panel-header">
               <span class="workshop-panel-serial"
                 >AT / CONTROL BOARD — 001</span
               >
-              <span class="workshop-panel-indicator">READY</span>
+              <div class="workshop-panel-status-group">
+                <button
+                  class="panel-audio-btn"
+                  type="button"
+                  data-audio-toggle
+                  aria-pressed="false"
+                >
+                  <span class="panel-audio-dot" aria-hidden="true"></span>
+                  <span class="panel-audio-text">AUDIO: OFF</span>
+                </button>
+                <span class="workshop-panel-indicator">LAMP OFF</span>
+              </div>
             </div>
 
             <div class="workshop-grid">
               <div class="workshop-module" id="workshop-shutter">
-                <h3>01 / The push button</h3>
+                <div class="workshop-module-head">
+                  <h3>01 / The push button</h3>
+                  <span
+                    class="frame-counter"
+                    aria-hidden="true"
+                    data-frame-counter
+                    >00</span
+                  >
+                </div>
                 <p>A camera shutter built for a deliberate press.</p>
                 <button
                   class="shutter-button"
@@ -314,7 +777,7 @@
                   data-shutter
                   aria-label="Press the camera shutter"
                 >
-                  <span aria-hidden="true">●</span>
+                  <span class="shutter-core" aria-hidden="true">●</span>
                 </button>
                 <p
                   class="workshop-readout"
@@ -327,17 +790,24 @@
               </div>
 
               <div class="workshop-module" id="workshop-switch">
-                <h3>02 / The switch</h3>
-                <p>Flip the lamp to change the panel light.</p>
+                <div class="workshop-module-head">
+                  <h3>02 / The switch</h3>
+                  <span class="lamp-jewel" aria-hidden="true"></span>
+                </div>
+                <p>Flip the lamp to illuminate the aluminum control board.</p>
                 <label class="switch-control">
                   <span class="switch-control-label">Panel lamp</span>
-                  <input
-                    class="switch-control-input"
-                    type="checkbox"
-                    data-lamp
-                  />
-                  <span class="switch-control-track" aria-hidden="true">
-                    <span class="switch-control-thumb"></span>
+                  <span class="switch-control-housing">
+                    <span class="switch-pos-label" aria-hidden="true">OFF</span>
+                    <input
+                      class="switch-control-input"
+                      type="checkbox"
+                      data-lamp
+                    />
+                    <span class="switch-control-track" aria-hidden="true">
+                      <span class="switch-control-thumb"></span>
+                    </span>
+                    <span class="switch-pos-label" aria-hidden="true">ON</span>
                   </span>
                 </label>
                 <p
@@ -352,33 +822,107 @@
 
               <div class="workshop-module" id="workshop-level">
                 <h3>03 / The fader</h3>
-                <p>Slide a studio control to set the level.</p>
+                <p>
+                  Slide the studio control to drive the needle and dim the lamp.
+                </p>
+                <div class="vu-meter" aria-hidden="true">
+                  <div class="vu-meter-scale">
+                    <span>-20</span>
+                    <span>-6</span>
+                    <span>0</span>
+                    <span class="vu-peak">+3</span>
+                  </div>
+                  <div class="vu-meter-arc"></div>
+                  <div class="vu-meter-needle" data-vu-needle></div>
+                  <div class="vu-meter-pivot"></div>
+                  <span class="vu-meter-label">VU</span>
+                </div>
                 <label class="fader-control" for="studio-level"
                   >Studio level</label
                 >
-                <input
-                  class="fader-input"
-                  id="studio-level"
-                  type="range"
-                  min="0"
-                  max="100"
-                  value="50"
-                  data-level
-                />
+                <div class="fader-slot-wrap">
+                  <input
+                    class="fader-input"
+                    id="studio-level"
+                    type="range"
+                    min="0"
+                    max="100"
+                    value="50"
+                    data-level
+                  />
+                  <div class="fader-ticks" aria-hidden="true">
+                    <span>0</span>
+                    <span>25</span>
+                    <span>50</span>
+                    <span>75</span>
+                    <span>100</span>
+                  </div>
+                </div>
                 <p class="workshop-readout">
                   Level:
                   <output for="studio-level" data-level-output>50</output>%
                 </p>
               </div>
+
+              <div class="workshop-module" id="workshop-dial">
+                <h3>04 / The rotary dial</h3>
+                <p>
+                  Drag, click, or use arrow keys to step through tactile stops.
+                </p>
+                <div class="dial-assembly">
+                  <div class="dial-scale" aria-hidden="true" data-dial-scale>
+                    <span style="--tick-i: 0"></span>
+                    <span style="--tick-i: 1"></span>
+                    <span style="--tick-i: 2"></span>
+                    <span style="--tick-i: 3"></span>
+                    <span style="--tick-i: 4"></span>
+                    <span style="--tick-i: 5"></span>
+                    <span style="--tick-i: 6"></span>
+                    <span style="--tick-i: 7"></span>
+                    <span style="--tick-i: 8"></span>
+                    <span style="--tick-i: 9"></span>
+                    <span style="--tick-i: 10"></span>
+                  </div>
+                  <div
+                    class="rotary-knob"
+                    role="slider"
+                    tabindex="0"
+                    aria-label="Precision rotary dial"
+                    aria-valuemin="0"
+                    aria-valuemax="10"
+                    aria-valuenow="4"
+                    aria-valuetext="Notch 4 of 10"
+                    data-rotary-dial
+                  >
+                    <span class="rotary-knob-cap" aria-hidden="true">
+                      <span class="rotary-knob-pointer"></span>
+                    </span>
+                  </div>
+                </div>
+                <p
+                  class="workshop-readout"
+                  data-dial-status
+                  role="status"
+                  aria-live="polite"
+                >
+                  Notch 04 · Medium click
+                </p>
+              </div>
             </div>
+
             <p class="workshop-panel-footer">
               Built for curious hands · Est. in pixels
             </p>
           </div>
         </section>
 
-        <section class="closing section-pad" aria-labelledby="closing-title">
-          <div class="closing-letter paper-sheet">
+        <section
+          class="closing section-pad"
+          id="closing"
+          aria-labelledby="closing-title"
+          data-section="controls"
+        >
+          <div class="closing-letter paper-sheet" data-reveal="letter">
             <p class="section-kicker">A note before you go</p>
             <h2 id="closing-title">Good design is something you feel.</h2>
             <p>
@@ -386,9 +930,14 @@
               memorable, and human. Take another look around.
             </p>
             <a class="button button-brass" href="#home">Back to the desk</a>
-            <span class="closing-stamp" aria-hidden="true"
-              >HANDLE<br />WITH<br />CURIOSITY</span
+            <button
+              class="closing-stamp"
+              type="button"
+              data-closing-stamp
+              aria-label="Rubber stamp: Handle with curiosity — click to re-stamp"
             >
+              HANDLE<br />WITH<br />CURIOSITY
+            </button>
           </div>
         </section>
       </main>
@@ -396,7 +945,7 @@
       <footer class="site-footer">
         <p>
           Almost Tangible <span aria-hidden="true">·</span> A skeuomorphic
-          design showcase - &copy; 2026 Lance Ducante.
+          design showcase — &copy; 2026 Lance Ducante.
         </p>
         <a href="#home">Return to top ↑</a>
       </footer>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Almost Tangible monogram">
+  <defs>
+    <!-- Top-left directional brushed brass body -->
+    <linearGradient id="brass-body" x1="12%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#f6e0a2" />
+      <stop offset="48%" stop-color="#c3964d" />
+      <stop offset="82%" stop-color="#966931" />
+      <stop offset="100%" stop-color="#764e22" />
+    </linearGradient>
+
+    <!-- Warm radial specular sheen from top-left desk light -->
+    <radialGradient id="brass-sheen" cx="30%" cy="24%" r="65%">
+      <stop offset="0%" stop-color="#fff6cf" stop-opacity="0.58" />
+      <stop offset="42%" stop-color="#f2d68e" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#3c2410" stop-opacity="0.22" />
+    </radialGradient>
+
+    <!-- Chamfered metallic bezel highlight -->
+    <linearGradient id="brass-bezel" x1="10%" y1="8%" x2="90%" y2="92%">
+      <stop offset="0%" stop-color="#fff4c4" />
+      <stop offset="50%" stop-color="#d8b064" />
+      <stop offset="100%" stop-color="#69431c" />
+    </linearGradient>
+
+    <!-- Recessed inner rim shadow -->
+    <linearGradient id="inner-groove" x1="12%" y1="12%" x2="88%" y2="88%">
+      <stop offset="0%" stop-color="#6b461f" stop-opacity="0.62" />
+      <stop offset="50%" stop-color="#8b5e2a" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#fff2c2" stop-opacity="0.58" />
+    </linearGradient>
+
+    <!-- Engraved letterpress ink fill -->
+    <linearGradient id="ink-deboss" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c1c0f" />
+      <stop offset="100%" stop-color="#4b341e" />
+    </linearGradient>
+
+    <!-- Shared AT monogram vector paths (optically kerned & centered at x=32) -->
+    <g id="at-monogram">
+      <path fill-rule="evenodd" d="M13.5 44.5 L21.5 20 H25.5 L33.5 44.5 H28.6 L26.7 38.4 H20.3 L18.4 44.5 Z M23.5 25.5 L21.4 34.4 H25.6 Z" />
+      <path d="M31.5 20 H50.5 V24.4 H43.3 V44.5 H38.7 V24.4 H31.5 Z" />
+    </g>
+  </defs>
+
+  <!-- Outer brass medallion -->
+  <circle cx="32" cy="32" r="30" fill="url(#brass-body)" stroke="url(#brass-bezel)" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="28.75" fill="url(#brass-sheen)" />
+
+  <!-- Subtle turned inner groove -->
+  <circle cx="32" cy="32" r="24.5" fill="none" stroke="url(#inner-groove)" stroke-width="1.35" />
+
+  <!-- Engraved letterpress highlight (bottom-right bevel catch) -->
+  <use href="#at-monogram" x="0.8" y="1" fill="#fff0bc" opacity="0.55" />
+
+  <!-- Engraved monogram -->
+  <use href="#at-monogram" fill="url(#ink-deboss)" />
+</svg>
